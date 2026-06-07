@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Sahil Jain</title>
+
+    <!-- bootstrap css cdn link  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+
+    <!-- custom css file -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- google font link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- bootstrap icon cdn link  -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css"
+    />
+
+    <!-- for adding animation to website we have use AOS library 
+    AOS Library css file cdn link -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- jquery cdn link  -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+  </head>
+  <body>
+    <!-- navbar starts -->
+    <nav
+      id="navbar-top"
+      class="navbar navbar-expand-lg navbar-light bg-white sticky-top"
+    >
+      <div class="container-fluid px-5">
+        <a class="navbar-brand fw-bold fs-2" href="#" style="color: #3f396d"
+          >Portfolio</a
+        >
+        <button
+          class="nav-menu d-md-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <i class="bi bi-menu-button-fill"></i>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav gap-4" style="font-size: 1.1rem">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#service">Service</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonial">Testimonials</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#blog">Blog</a>
+            </li>
+          </ul>
+        </div>
+        <a href="#contact"
+   class="c-btn ms-4 py-2 px-4 rounded-pill d-none d-md-inline-block"
+   style="text-decoration: none;">
+   Contact
+</a>
+      </div>
+    </nav>
+    <!-- navbar ends here -->
+
+    <!-- home section starts  -->
+    <section class="home pt-5 pb-5" id="home">
+      <div class="row justify-content-evenly align-middle">
+        <!-- here data-aos is used for adding aos animation  -->
+        <div class="col-10 col-md-6 text-center text-md-start" data-aos="slide-right">
+          <h2 style="color: #3f396d">
+            Hello! I Am <br /><span class="c-orange">Sahil Jain</span>
+          </h2>
+          <p class="text-muted">
+            I'm a Computer Science Engineering student and passionate web developer 
+        who enjoys building modern, responsive, and user-friendly web applications. 
+        I have experience working with Java, Spring Boot, Angular, MySQL, and Firebase, 
+        along with developing real-world projects like hotel booking systems and e-commerce platforms.
+         <br><br>
+        I love solving problems, learning new technologies, and collaborating with teams to create impactful solutions. 
+        Apart from development, I actively participate in hackathons, leadership activities, and technical communities.
+          </p>
+          <button class="c-btn h-btn mt-3 py-3 px-5 rounded-pill">
+            Hire Me
+          </button>
+          <a href="" class="link ms-4 d-none">See My Work</a>
+        </div>
+        <div class="col-10 col-md-4 d-none d-md-block">
+          <img src="images/Sahil jain (2).png" class="img-fluid" alt="" />
+        </div>
+      </div>
+    </section>
+    <!-- home section ends here -->
+
+    <!-- expertise section starts -->
+    <section class="expertise mt-5" id="service">
+  <div class="heading text-center">
+    <small>My Expertise</small>
+    <h3>
+      Provide Wide Range of <br />
+      Digital Services
+    </h3>
+  </div>
+
+  <div class="row justify-content-evenly mt-5">
+
+    <!-- Service 1 -->
+    <div class="col-10 col-md-4" data-aos="fade-up">
+      <div class="service-card">
+        <div class="img">
+          <img
+            src="images/service-icon1.png"
+            class="w-25 img-fluid img"
+            alt=""
+          />
+        </div>
+
+        <div class="content mt-3">
+          <h4>Web Development</h4>
+
+          <p class="text-muted">
+            Creating responsive and modern web applications with clean UI,
+            optimized performance, and seamless user experience.
+          </p>
+
+          <a href="" class="link">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 2 -->
+    <div class="col-md-4 col-10" data-aos="fade-up">
+      <div class="service-card">
+        <div class="img">
+          <img
+            src="images/service-icon2.png"
+            class="w-25 img-fluid img"
+            alt=""
+          />
+        </div>
+
+        <div class="content mt-3">
+          <h4>Backend Development</h4>
+
+          <p class="text-muted">
+            Building secure backend systems and REST APIs using Java,
+            Spring Boot, MySQL, and authentication technologies.
+          </p>
+
+          <a href="" class="link">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 3 -->
+    <div class="col-md-4 col-10" data-aos="fade-up">
+      <div class="service-card">
+        <div class="img">
+          <img
+            src="images/service-icon3.png"
+            class="w-25 img-fluid img"
+            alt=""
+          />
+        </div>
+
+        <div class="content mt-3">
+          <h4>Problem Solving</h4>
+
+          <p class="text-muted">
+            Solving real-world coding challenges with strong knowledge of
+            Data Structures, Algorithms, debugging, and optimization.
+          </p>
+
+          <a href="" class="link">Read More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+    <!-- expertise section ends here -->
+
+    <!-- skill section starts -->
+   <section class="skill mt-5 py-5" id="about">
+  <div class="row justify-content-evenly">
+
+    <div class="col-10 col-md-5 skill-with-progress" data-aos="slide-right">
+
+      <div class="row justify-content-evenly">
+
+        <!-- HTML CSS -->
+        <div class="col-10 col-md-6">
+          <div class="progress-card ms-3 ms-md-0">
+            <div class="circular-progress html-css">
+              <span class="progress-value html-progress">90%</span>
+            </div>
+            <br />
+            <span class="text">HTML & CSS</span>
+          </div>
+        </div>
+
+        <!-- Java -->
+        <div class="col-10 col-md-6 mt-4 mt-md-0">
+          <div class="progress-card ms-3 ms-md-0">
+            <div class="circular-progress javascript">
+              <span class="progress-value javascript-progress">85%</span>
+            </div>
+            <br />
+            <span class="text">Java</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="row justify-content-evenly mt-4">
+
+        <!-- Spring Boot -->
+        <div class="col-10 col-md-6">
+          <div class="progress-card ms-3 ms-md-0">
+            <div class="circular-progress php">
+              <span class="progress-value php-progress">80%</span>
+            </div>
+            <br />
+            <span class="text">Spring Boot</span>
+          </div>
+        </div>
+
+        <!-- MySQL -->
+        <div class="col-10 col-md-6 mt-4 mt-md-0">
+          <div class="progress-card ms-3 ms-md-0">
+            <div class="circular-progress reactjs">
+              <span class="progress-value reactjs-progress">75%</span>
+            </div>
+            <br />
+            <span class="text">MySQL</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="col-10 col-md-5 skill-detail" data-aos="slide-left">
+
+      <div class="heading mt-5 mt-md-3">
+
+        <small>My Skills</small>
+
+        <h3>Building Modern & Scalable Digital Solutions</h3>
+
+        <p class="text-muted">
+          Passionate about developing responsive web applications and backend
+          systems using modern technologies like Java, Spring Boot, Angular,
+          MySQL, and Firebase.
+        </p>
+
+        <p class="text-muted">
+          Strong understanding of problem-solving, REST APIs, authentication,
+          database management, and creating user-friendly digital experiences.
+        </p>
+
+        <button class="c-btn h-btn mt-3 py-3 px-5 rounded-pill">
+
+          <a
+            href="Sahil_Jain_Resume.pdf"
+            download="Sahil_Jain_Resume"
+            style="text-decoration: none; color: #fff;"
+          >
+            Download CV
+          </a>
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+    <!-- skill section end here -->
+
+    <!-- portfolio section starts here -->
+   <section class="portfolio" id="portfolio">
+  <div class="heading text-center pt-5">
+    <small>Creative Work</small>
+    <h3>Check My Portfolio</h3>
+  </div>
+
+  <div id="myBtnContainer" class="text-center mt-4">
+    <button class="filter-item" data-filter="all">All</button>
+    <button class="filter-item" data-filter="java">Java</button>
+    <button class="filter-item" data-filter="webapp">Web App</button>
+    <button class="filter-item" data-filter="fullstack">Full Stack</button>
+    <button class="filter-item" data-filter="backend">Backend</button>
+  </div>
+
+  <div class="portfolio-body">
+
+    <!-- First Row -->
+    <div class="row justify-content-evenly px-4">
+
+      <!-- E-commerce -->
+      <div class="post col-md-4 webapp all col-10 mt-3 mt-md-0" data-aos="fade-up">
+        <div class="card">
+          <img src="images/e-commerce.png" class="card-img-top" alt="..." />
+
+          <div class="card-body text-center">
+            <h4 class="card-title">E-commerce Platform</h4>
+
+            <span class="badge bg-secondary badge-pill">HTML&CSS</span>
+            <span class="badge bg-secondary badge-pill">JavaScript</span>
+            <span class="badge bg-secondary badge-pill mb-2">Web App</span>
+            <br />
+
+            <a href="#" class="link">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotel Booking -->
+      <div class="post col-md-4 fullstack all col-10 mt-3 mt-md-0" data-aos="fade-up">
+        <div class="card">
+          <img
+            src="images/hotel-booking.png"
+            class="card-img-top"
+            alt="..."
+          />
+
+          <div class="card-body text-center">
+            <h4 class="card-title">Hotel Booking System</h4>
+
+            <span class="badge bg-secondary badge-pill">Java</span>
+            <span class="badge bg-secondary badge-pill">Spring Boot</span>
+            <span class="badge bg-secondary badge-pill mb-2">Full Stack</span>
+            <br />
+
+            <a href="#" class="read-more-btn link">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIH Chatbot -->
+      <div class="post col-md-4 backend all col-10 mt-3 mt-md-0" data-aos="fade-up">
+        <div class="card">
+          <img src="images/aichatbot.png" class="card-img-top" alt="..." />
+
+          <div class="card-body text-center">
+            <h4 class="card-title">AI Chatbot</h4>
+
+            <span class="badge bg-secondary badge-pill">AI</span>
+            <span class="badge bg-secondary badge-pill">Java</span>
+            <span class="badge bg-secondary badge-pill mb-2">Backend</span>
+            <br />
+
+            <a href="#" class="read-more-btn link">Read More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Second Row -->
+    <div class="row justify-content-evenly mt-4 px-4">
+
+      <!-- Portfolio -->
+      <div class="post col-md-4 webapp all col-10 mt-3 mt-md-0" data-aos="fade-up">
+        <div class="card">
+          <img src="images/portfolio.png" class="card-img-top" alt="..." />
+
+          <div class="card-body text-center">
+            <h4 class="card-title">Personal Portfolio</h4>
+
+            <span class="badge bg-secondary badge-pill">HTML&CSS</span>
+            <span class="badge bg-secondary badge-pill">Bootstrap</span>
+            <span class="badge bg-secondary badge-pill mb-2">Website</span>
+            <br />
+
+            <a href="#" class="read-more-btn link">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- REST API -->
+      <div class="post col-md-4 backend all col-10 mt-3 mt-md-0" data-aos="fade-up">
+        <div class="card">
+          <img src="images/rest api.png" class="card-img-top" alt="..." />
+
+          <div class="card-body text-center">
+            <h4 class="card-title">REST API Services</h4>
+
+            <span class="badge bg-secondary badge-pill">Spring Boot</span>
+            <span class="badge bg-secondary badge-pill">MySQL</span>
+            <span class="badge bg-secondary badge-pill mb-2">Backend</span>
+            <br />
+
+            <a href="#" class="read-more-btn link">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Internship Work -->
+      <div class="post col-md-4 java all col-10 mt-3 mt-md-0" data-aos="fade-up">
+        <div class="card">
+          <img
+            src="images/ultrxpret.png"
+            class="card-img-top"
+            alt="..."
+          />
+
+          <div class="card-body text-center">
+            <h4 class="card-title">Web Development Work</h4>
+
+            <span class="badge bg-secondary badge-pill">Angular</span>
+            <span class="badge bg-secondary badge-pill">Firebase</span>
+            <span class="badge bg-secondary badge-pill mb-2">Java</span>
+            <br />
+
+            <a href="#" class="read-more-btn link">Read More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+    <!-- portfolio section ends here -->
+
+    <!-- testimonial section starts  -->
+    <section class="achievement-section" id="achievement">
+
+  <div class="container-fluid px-lg-5 px-3">
+
+    <!-- Heading -->
+    <div class="text-center section-title" data-aos="fade-up">
+
+      <small>MY JOURNEY</small>
+
+      <h2>
+        Leadership, Innovation <br>
+        & Real Impact
+      </h2>
+
+      <p>
+        Beyond coding, I believe in creating impactful digital solutions
+        through leadership, innovation, teamwork, and continuous learning.
+      </p>
+
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Card 1 -->
+      <div class="col-lg-6 col-md-6 col-12" data-aos="zoom-in">
+
+        <div class="achievement-card">
+
+          <div class="icon-box">
+            <i class="bi bi-robot"></i>
+          </div>
+
+          <h4>Smart India Hackathon 2024</h4>
+
+          <p>
+            Led an AI-powered chatbot project for the Department of Justice
+            focused on accessibility and enhanced user interaction.
+          </p>
+
+          <span class="achievement-tag">
+            Team Leadership
+          </span>
+
+        </div>
+
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-6 col-md-6 col-12" data-aos="zoom-in">
+
+        <div class="achievement-card">
+
+          <div class="icon-box">
+            <i class="bi bi-trophy-fill"></i>
+          </div>
+
+          <h4>Technovate Hackathon Finalist</h4>
+
+          <p>
+            Finalist at the prestigious Technovate Hackathon organized
+            by Times of India among innovative student teams.
+          </p>
+
+          <span class="achievement-tag">
+            Innovation
+          </span>
+
+        </div>
+
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-6 col-md-6 col-12" data-aos="zoom-in">
+
+        <div class="achievement-card">
+
+          <div class="icon-box">
+            <i class="bi bi-building-check"></i>
+          </div>
+
+          <h4>Accessibility Audit Recognition</h4>
+
+          <p>
+            Led accessibility audits across 35 government buildings and
+            received recognition from YI Bhopal & YI National.
+          </p>
+
+          <span class="achievement-tag">
+            Social Impact
+          </span>
+
+        </div>
+
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-6 col-md-6 col-12" data-aos="zoom-in">
+
+        <div class="achievement-card">
+
+          <div class="icon-box">
+            <i class="bi bi-people-fill"></i>
+          </div>
+
+          <h4>Student Leadership</h4>
+
+          <p>
+            Managed teams, organized events, podcasts, and youth initiatives
+            as Chairman and Club President at LNCT Bhopal.
+          </p>
+
+          <span class="achievement-tag">
+            Leadership
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+    <!-- testimonial ends here -->
+
+    <!-- blog section starts -->
+    <!-- =========================
+     EXPERIENCE SECTION
+========================= -->
+
+<section class="experience-section py-5" id="experience">
+
+  <div class="container-fluid px-lg-5 px-3">
+
+    <!-- Heading -->
+
+    <div class="text-center section-title mb-5">
+
+      <small>MY EXPERIENCE</small>
+
+      <h2>
+        Experience & Certifications
+      </h2>
+
+      <p>
+        A glimpse of my professional experience, certifications,
+        and technical learning journey.
+      </p>
+
+    </div>
+
+    <!-- Cards -->
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- CARD 1 -->
+
+      <div class="col-lg-4 col-md-6 col-12">
+
+        <div class="experience-card">
+
+          <img
+            src="images/webdev.jpeg"
+            class="card-img-top"
+            alt=""
+          >
+
+          <div class="experience-content">
+
+            <span class="experience-badge">
+              Internship
+            </span>
+
+            <h4>Web Developer Intern</h4>
+
+            <p>
+              Worked on responsive web applications and reusable UI
+              components during my internship experience.
+            </p>
+
+            <a
+              href="#"
+              class="experience-link"
+              data-bs-toggle="modal"
+              data-bs-target="#internModal"
+            >
+              View Details
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="col-lg-4 col-md-6 col-12">
+
+        <div class="experience-card">
+
+          <img
+            src="images/pd1.png"
+            class="card-img-top"
+            alt=""
+          >
+
+          <div class="experience-content">
+
+            <span class="experience-badge">
+              Certification
+            </span>
+
+            <h4>Salesforce Certifications</h4>
+
+            <p>
+              Earned Salesforce certifications including AI Associate
+              and Platform Developer-I credentials.
+            </p>
+
+            <a
+              href="#"
+              class="experience-link"
+              data-bs-toggle="modal"
+              data-bs-target="#salesforceModal"
+            >
+              View Details
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="col-lg-4 col-md-6 col-12">
+
+        <div class="experience-card">
+
+          <img
+            src="images/java-cer.jpeg"
+            class="card-img-top"
+            alt=""
+          >
+
+          <div class="experience-content">
+
+            <span class="experience-badge">
+              Technical Skills
+            </span>
+
+            <h4>DSA & Java Development</h4>
+
+            <p>
+              Strong understanding of Java, Spring Boot, REST APIs,
+              DSA, and backend development concepts.
+            </p>
+
+            <a
+              href="#"
+              class="experience-link"
+              data-bs-toggle="modal"
+              data-bs-target="#javaModal"
+            >
+              View Details
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     MODAL 1
+========================= -->
+
+<div
+  class="modal fade"
+  id="internModal"
+  tabindex="-1"
+  aria-hidden="true"
+>
+
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+
+    <div class="modal-content custom-modal">
+
+      <button
+        type="button"
+        class="btn-close custom-close"
+        data-bs-dismiss="modal"
+      ></button>
+
+      <div class="modal-body p-0">
+
+        <div class="modal-banner">
+
+          <img
+            src="images/webdev.jpeg"
+            class="img-fluid"
+            alt=""
+          >
+
+        </div>
+
+        <div class="modal-info p-4">
+
+          <span class="experience-badge">
+            Internship Experience
+          </span>
+
+          <h2 class="mt-3">
+            Web Developer Intern
+          </h2>
+
+          <p class="text-muted mt-3">
+
+            Worked as a Web Developer Intern at Ultra Creation IT Solutions
+            where I developed responsive web applications, reusable UI
+            components, and collaborated with backend teams.
+
+          </p>
+
+          <div class="tech-stack mt-4">
+
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Angular</span>
+            <span>Firebase</span>
+
+          </div>
+
+          <div class="mt-4">
+
+            <h5>Key Contributions</h5>
+
+            <ul class="mt-3">
+
+              <li>
+                Built reusable frontend components.
+              </li>
+
+              <li>
+                Improved responsiveness across devices.
+              </li>
+
+              <li>
+                Optimized API integration with backend systems.
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- =========================
+     MODAL 2
+========================= -->
+
+<div
+  class="modal fade"
+  id="salesforceModal"
+  tabindex="-1"
+  aria-hidden="true"
+>
+
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+
+    <div class="modal-content custom-modal">
+
+      <button
+        type="button"
+        class="btn-close custom-close"
+        data-bs-dismiss="modal"
+      ></button>
+
+      <div class="modal-body p-0">
+
+        <div class="modal-banner">
+
+          <img
+            src="images/pd1.png"
+            class="img-fluid"
+            alt=""
+          >
+
+        </div>
+
+        <div class="modal-info p-4">
+
+          <span class="experience-badge">
+            Certifications
+          </span>
+
+          <h2 class="mt-3">
+            Salesforce Certifications
+          </h2>
+
+          <p class="text-muted mt-3">
+
+            Achieved Salesforce AI Associate and Platform Developer-I
+            certifications to strengthen understanding of CRM,
+            cloud platforms, and enterprise solutions.
+
+          </p>
+
+          <div class="tech-stack mt-4">
+
+            <span>Salesforce</span>
+            <span>CRM</span>
+            <span>Cloud</span>
+            <span>AI</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- =========================
+     MODAL 3
+========================= -->
+
+<div
+  class="modal fade"
+  id="javaModal"
+  tabindex="-1"
+  aria-hidden="true"
+>
+
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+
+    <div class="modal-content custom-modal">
+
+      <button
+        type="button"
+        class="btn-close custom-close"
+        data-bs-dismiss="modal"
+      ></button>
+
+      <div class="modal-body p-0">
+
+        <div class="modal-banner">
+
+          <img
+            src="images/java-cer.jpeg"
+            class="img-fluid"
+            alt=""
+          >
+
+        </div>
+
+        <div class="modal-info p-4">
+
+          <span class="experience-badge">
+            Technical Skills
+          </span>
+
+          <h2 class="mt-3">
+            DSA & Java Development
+          </h2>
+
+          <p class="text-muted mt-3">
+
+            Strong understanding of Data Structures & Algorithms,
+            backend systems, Spring Boot, REST APIs, and database management.
+
+          </p>
+
+          <div class="tech-stack mt-4">
+
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>MySQL</span>
+            <span>REST APIs</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+    <!-- blog section ends here -->
+
+    <!-- contact section starts -->
+   <section class="contact-section py-5" id="contact">
+
+  <div class="container-fluid px-lg-5 px-3">
+
+    <!-- heading -->
+
+    <div class="text-center section-title mb-5">
+
+      <small>GET IN TOUCH</small>
+
+      <h2>
+        Let’s Build Something Amazing Together
+      </h2>
+
+      <p>
+        Have a project idea, internship opportunity, or just want to connect?
+        Feel free to reach out anytime.
+      </p>
+
+    </div>
+
+    <!-- content -->
+
+    <div class="row align-items-center g-5">
+
+      <!-- left side -->
+
+      <div class="col-lg-5 col-12" data-aos="fade-right">
+
+        <div class="contact-info-card">
+
+          <h3 class="mb-4">
+            Contact Information
+          </h3>
+
+          <!-- item -->
+
+          <div class="contact-item">
+
+            <div class="contact-icon">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+
+            <div>
+              <h5>Location</h5>
+              <p>Bhopal, Madhya Pradesh, India</p>
+            </div>
+
+          </div>
+
+          <!-- item -->
+
+          <div class="contact-item">
+
+            <div class="contact-icon">
+              <i class="bi bi-telephone-fill"></i>
+            </div>
+
+            <div>
+              <h5>Phone</h5>
+              <p>+91 9893161295</p>
+            </div>
+
+          </div>
+
+          <!-- item -->
+
+          <div class="contact-item">
+
+            <div class="contact-icon">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+
+            <div>
+              <h5>Email</h5>
+              <p>sahil.ofc2003@gmail.com</p>
+            </div>
+
+          </div>
+
+          <!-- item -->
+
+          <div class="contact-item">
+
+            <div class="contact-icon">
+              <i class="bi bi-github"></i>
+            </div>
+
+            <div>
+              <h5>GitHub</h5>
+              <p>https://github.com/sahil01-ops</p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- right side -->
+
+      <div class="col-lg-7 col-12" data-aos="fade-left">
+
+        <div class="contact-form-card">
+
+          <form>
+
+            <div class="row">
+
+              <div class="col-md-6 mb-4">
+
+                <input
+                  type="text"
+                  class="form-control custom-input"
+                  placeholder="Your Name"
+                >
+
+              </div>
+
+              <div class="col-md-6 mb-4">
+
+                <input
+                  type="email"
+                  class="form-control custom-input"
+                  placeholder="Your Email"
+                >
+
+              </div>
+
+            </div>
+
+            <div class="mb-4">
+
+              <input
+                type="text"
+                class="form-control custom-input"
+                placeholder="Subject"
+              >
+
+            </div>
+
+            <div class="mb-4">
+
+              <textarea
+                class="form-control custom-input"
+                rows="6"
+                placeholder="Write Your Message..."
+              ></textarea>
+
+            </div>
+
+            <button
+              type="submit"
+              class="contact-btn"
+            >
+              Send Message
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- back to top -->
+
+<button
+  type="button"
+  class="btn btn-floating btn-lg rounded-pill"
+  id="btn-back-to-top"
+>
+  <i class="bi bi-arrow-up"></i>
+</button>
+    <!-- footer section starts  -->
+    <footer class="footer-section text-center">
+
+  <div class="container-fluid px-lg-5 px-3">
+
+    <!-- logo -->
+
+    <h2 class="footer-logo" data-aos="fade-up">
+      Sahil Jain
+    </h2>
+
+    <!-- nav links -->
+
+    <div class="footer-links mt-4" data-aos="fade-up">
+
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#service">Skills</a>
+      <a href="#portfolio">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+
+    </div>
+
+    <!-- social icons -->
+
+    <div class="footer-social mt-5" data-aos="fade-up">
+
+      <!-- linkedin -->
+
+      <a
+        href="https://www.linkedin.com/in/sahil-jain-808a4425b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+        target="_blank"
+        class="social-icon linkedin"
+      >
+        <i class="bi bi-linkedin"></i>
+      </a>
+
+      <!-- github -->
+
+      <a
+        href="https://github.com"
+        target="_blank"
+        class="social-icon github"
+      >
+        <i class="bi bi-github"></i>
+      </a>
+
+      <!-- email -->
+
+      <a
+        href="mailto:sahil.ofc2003@gmail.com"
+        class="social-icon email"
+      >
+        <i class="bi bi-envelope-fill"></i>
+      </a>
+
+    </div>
+
+    <!-- line -->
+
+    <div class="footer-line"></div>
+
+    <!-- copyright -->
+
+    <p class="footer-copy">
+      © 2026 Sahil Jain. All Rights Reserved.
+    </p>
+
+  </div>
+
+</footer>
+
+<!-- =========================
+     BACK TO TOP
+========================= -->
+
+<button
+  type="button"
+  class="btn btn-floating btn-lg rounded-pill"
+  id="btn-back-to-top"
+>
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- bootstrap javascript -->
+
+<script
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+  crossorigin="anonymous"
+></script>
+
+<!-- AOS -->
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+<script>
+
+  AOS.init({
+    duration: 1000,
+    offset: 50,
+  });
+
+</script>
+
+<!-- custom js -->
+
+<script src="js/script.js"></script>
+  </body> 
+</html>
